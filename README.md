@@ -2,28 +2,38 @@
 
 💡 "Aprender nunca é demais, e cada desafio é uma oportunidade!"
 
-Sou Rute, tenho 25 anos e moro em Recife. Estou estudando tecnologia e cada dia descobrindo coisas novas que me encantam nessa área. 💙
-Atualmente estou cursando Técnico em Desenvolvimento de Sistemas, o que tem ampliado muito minha visão sobre programação e tecnologia.
+Sou Rute, tenho 26 anos e moro em Recife. Sou apaixonada por tecnologia e cada dia descubro coisas novas que me encantam nessa área. 💙
+Atualmente estou cursando Análise e Desenvolvimento de Sistemas, com formação técnica em Desenvolvimento de Sistemas e certificação AWS Certified Cloud Practitioner. Tenho experiência prática com desenvolvimento front-end em ambiente corporativo, o que tem ampliado muito minha visão sobre programação e tecnologia.
 
 📚 O que estou estudando atualmente?
+
+🔷 TypeScript
 
 🚀 JavaScript
 
 ⚛️ React
 
+▲ Next.js
+
+☁️ AWS
+
 🐍 Python
 
 🛢️ MySQL
+
+🐘 PostgreSQL
 
 🗄️ Banco de Dados
 
 🌐 Node.js
 
+
+
 Cada experiência tem sido incrível, e estou muito animada para continuar me desenvolvendo nesse campo dinâmico e cheio de oportunidades!
 
 🎯 Objetivo
 
-Busco oportunidades na área de Tecnologia da Informação, onde eu possa aplicar meus conhecimentos em programação, banco de dados e resolução de problemas, contribuindo para o crescimento da empresa enquanto continuo aprendendo e evoluindo profissionalmente.
+Busco oportunidades na área de Tecnologia da Informação, onde eu possa aplicar meus conhecimentos em programação, nuvem, banco de dados e resolução de problemas, contribuindo para o crescimento da empresa enquanto continuo aprendendo e evoluindo profissionalmente.
 
 
 🔗 Conecte-se comigo
